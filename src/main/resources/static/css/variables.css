@@ -1,0 +1,2 @@
+@import url('/css/responsive.css');
+:root{--ink:#f5f8fc;--muted:#9ba8ba;--muted-2:#6f7c8f;--night:#070b14;--navy:#0b1220;--surface:#101a2a;--surface-2:#142237;--cyan:#00d4ff;--blue:#247bff;--lime:#c8f36c;--line:rgba(255,255,255,.11);--line-strong:rgba(255,255,255,.2);--radius-sm:10px;--radius-md:18px;--radius-lg:28px;--container:1240px;--ease:cubic-bezier(.2,.75,.25,1);--shadow:0 25px 70px rgba(0,0,0,.28)}
