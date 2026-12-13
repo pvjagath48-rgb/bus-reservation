@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/css/:path*", "destination": "/src/main/resources/static/css/:path*" },
+    { "source": "/js/:path*", "destination": "/src/main/resources/static/js/:path*" },
+    { "source": "/customer/:path*", "destination": "/src/main/webapp/WEB-INF/views/customer/:path*" },
+    { "source": "/admin/:path*", "destination": "/src/main/webapp/WEB-INF/views/admin/:path*" }
+  ]
+}
